@@ -31,7 +31,9 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-8 text-sm font-medium text-foreground/80">
           <Link href="#about" className="hover:text-primary transition-colors">About</Link>
           <Link href="#studenthub" className="hover:text-primary transition-colors">Project</Link>
+          <Link href="#projects" className="hover:text-primary transition-colors">Projects</Link>
           <Link href="#skills" className="hover:text-primary transition-colors">Skills</Link>
+          <Link href="#certificates" className="hover:text-primary transition-colors">Certificates</Link>
           <Link href="#education" className="hover:text-primary transition-colors">Education</Link>
         </div>
 
